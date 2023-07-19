@@ -6,7 +6,7 @@ The purpose of this template app is to provide an opinionated starting point for
 
 Before attempting the developer setup please review the [Project structure overview](project-structure/overview.md) and [Solution requirements](requirements.md)
 
-Once you have all of the requirements, check the [Developer setup](dev-setup-index.md) guide.
+Once you have all of the requirements, check the [Developer setup](developer-setup/dev-setup-index.md) guide.
 
 ## Contributing
 
